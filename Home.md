@@ -1,11 +1,17 @@
+# Summary
+
+ParKrowd is a website where users can submit when and where they park on the NYC streets as well as the number of open spots nearby, and when they leave their spot. This data is used to give an accurate depiction of the real-time parking available in any given neighborhood. ParKrowd will interface with public parking lot owners to allow for reserved parking at a lot, similar to existing parking applications. In addition, we will provide a system for private parking spot owners to rent out their space: imagine AirBnB, but for parking spots.
+
 # ParKrowd - High Level Context Analysis Diagram
 
 ![High Level Context Diagram](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-2/assets/52246554/2c8f34fe-5d3b-43ca-b56d-3b2fdab215ae)
 
+# Epics & Issues (User Stories)
 
-# Summary
+![Screenshot 2023-09-27 at 11 08 48](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-2/assets/52246554/72518117-5991-45d6-93d1-0b6c25274385)
 
-ParKrowd is a website where users can submit when and where they park on the NYC streets as well as the number of open spots nearby, and when they leave their spot. This data is used to give an accurate depiction of the real-time parking available in any given neighborhood. ParKrowd will interface with public parking lot owners to allow for reserved parking at a lot, similar to existing parking applications. In addition, we will provide a system for private parking spot owners to rent out their space: imagine AirBnB, but for parking spots.
+
+
 
 
 
