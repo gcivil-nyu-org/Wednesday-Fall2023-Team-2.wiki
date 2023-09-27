@@ -8,7 +8,8 @@ ParKrowd is a website where users can submit when and where they park on the NYC
 
 # Epics & Issues (User Stories)
 
-![Screenshot 2023-09-27 at 11 08 48](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-2/assets/52246554/72518117-5991-45d6-93d1-0b6c25274385)
+<img width="621" alt="Screenshot 2023-09-27 at 11 10 46" src="https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-2/assets/52246554/2704e347-d830-442d-a551-5dce9674e351">
+
 
 
 
