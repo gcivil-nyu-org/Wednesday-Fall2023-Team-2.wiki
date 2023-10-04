@@ -6,14 +6,15 @@ ParKrowd is a website where users can submit when and where they park on the NYC
 
 ![High Level Context Diagram](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-2/assets/52246554/2c8f34fe-5d3b-43ca-b56d-3b2fdab215ae)
 
-# ParKrowd - High Level Diagram
-
-![High Level Design - Crowd Part 3](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-2/assets/143745586/021e13c7-ca19-49c5-ab8f-55002782b262)
-
 
 # Epics & Issues (User Stories)
 
 <img width="621" alt="Screenshot 2023-09-27 at 11 10 46" src="https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-2/assets/52246554/2704e347-d830-442d-a551-5dce9674e351">
+
+
+# ParKrowd - High Level Diagram
+
+![High Level Design - Crowd Part 3](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-2/assets/143745586/021e13c7-ca19-49c5-ab8f-55002782b262)
 
 
 
