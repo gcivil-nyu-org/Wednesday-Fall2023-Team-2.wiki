@@ -6,9 +6,10 @@
 ![High Level Design - Interactive Map (1)](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-2/assets/90436243/2acc12c7-dccf-4228-a709-10c852212a87)
 
 # Crowd Sourcing Part I
+[Crowd Part 1 (1).pdf](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-2/files/12807262/Crowd.Part.1.1.pdf)
 
-# Cloud Sourcing Part II
+# Crowd Sourcing Part II
 ![High Level Design - Crowd Part 2](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-2/assets/90436243/0333c7d7-0a4c-45e8-a65c-a1f32ad33d3e)
 
-# Cloud Sourcing Part III
+# Crowd Sourcing Part III
 ![High Level Design - Crowd Part 3](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-2/assets/90436243/9eb06170-6b2b-46a0-a27f-a84e5d06fd9c)
